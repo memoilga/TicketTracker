@@ -1,0 +1,39 @@
+# .NET build output
+bin/
+obj/
+*.user
+.vs/
+
+# Node / frontend build output
+node_modules/
+dist/
+build/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test / coverage output
+TestResults/
+coverage/
+playwright-report/
+test-results/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Editor / IDE noise
+.idea/
+*.suo
+*.swp
+.claude/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Local container bind-mount data
+/data/
